@@ -1,0 +1,37 @@
+---
+# Read-only reference workflow. Run only against the authorized lab inventory.
+- name: Collect scoped RouterOS configuration snapshots
+  hosts: managed_routers
+  gather_facts: false
+  tasks:
+    - name: Require explicit private backup directory
+      ansible.builtin.assert:
+        that:
+          - backup_dir is defined
+          - backup_dir | length > 1
+          - backup_dir is match('^/')
+          - inventory_hostname is match('^[A-Za-z0-9_-]+$')
+    - name: Collect export followed by a command completion marker
+      community.routeros.command:
+        commands:
+          - /export
+          - ':put "ISP-SCOPED-EXPORT-END"'
+      register: exported
+      no_log: true
+      changed_when: false
+    - name: Require exact marker in second command output
+      ansible.builtin.assert:
+        that:
+          - exported.stdout | length == 2
+          - "'ISP-SCOPED-EXPORT-END' in (exported.stdout[1].splitlines() | map('trim') | list)"
+      no_log: true
+    - name: Save raw scoped export with verified marker
+      ansible.builtin.copy:
+        content: |
+          {{ exported.stdout[0] }}
+          ISP-SCOPED-EXPORT-END
+        dest: "{{ backup_dir }}/{{ inventory_hostname }}.raw"
+        mode: '0600'
+        force: false
+      delegate_to: localhost
+      no_log: true

@@ -14,5 +14,6 @@
     - name: Confirm identity matches inventory
       ansible.builtin.assert:
         that:
-          - ("name: " ~ inventory_hostname) in (identity.stdout[0] | trim)
+          - >-
+            ("name: " ~ inventory_hostname) in (identity.stdout[0] | trim)
         fail_msg: "Unexpected device identity"

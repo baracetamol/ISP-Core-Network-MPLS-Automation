@@ -38,3 +38,9 @@ At this management milestone, CE1–CE4 were customer service devices but not ye
 ## Version files
 - [Earlier seven-router dashboard source](dashboard/)
 - [Seven-router Ansible inventory and health audit](ansible/)
+
+## Reproduction resources
+
+- [Zabbix and Ansible setup](../../lab-reproduction/docs/ADVANCED-SETUP.md)
+- [Seven-router dashboard reference](../../lab-reproduction/monitoring/V2.0-dashboard/)
+- [Baseline lab installation](../../lab-reproduction/baseline/INSTALL.md)

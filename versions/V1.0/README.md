@@ -24,3 +24,11 @@ The final acceptance evidence was obtained during later integration, not on a se
 ![V1.0 dual-edge logical topology](topology.png)
 
 [Controlled failover verification checklist](failover-verification.md)
+
+## Reproduction resources
+
+- [V0.0 starter lab](../../lab-reproduction/baseline/INSTALL.md)
+- [Failover evidence and visual case study](../../lab-reproduction/evidence/V1.0/)
+- [Advanced setup guide](../../lab-reproduction/docs/ADVANCED-SETUP.md)
+
+The later dual-upstream router configurations and topology are not yet included.

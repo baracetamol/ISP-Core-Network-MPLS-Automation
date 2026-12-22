@@ -1,0 +1,14 @@
+**/config.json
+**/inventory.ini
+**/vault.yml
+**/vault-pass
+**/.env
+**/.venv/
+**/__pycache__/
+**/*.raw
+**/*.backup
+**/*.log
+**/*.key
+**/*.pem
+**/backups/
+**/reports/

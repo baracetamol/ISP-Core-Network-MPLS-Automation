@@ -1,0 +1,19 @@
+---
+# Read-only reference playbook; use with independently verified SSH host keys.
+- name: Verify router identities and software
+  hosts: managed_routers
+  gather_facts: false
+  tasks:
+    - name: Read device identity
+      community.routeros.command:
+        commands:
+          - /system identity print
+      register: identity
+      changed_when: false
+
+    - name: Confirm identity matches inventory
+      ansible.builtin.assert:
+        that:
+          - >-
+            ("name: " ~ inventory_hostname) in (identity.stdout[0] | trim)
+        fail_msg: "Unexpected device identity"

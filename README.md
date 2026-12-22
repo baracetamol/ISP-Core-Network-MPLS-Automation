@@ -13,6 +13,20 @@ A service-provider networking portfolio built with MikroTik CHR, PNETLab, Ansibl
 
 Each version has its own README and architecture/evidence. The version folders organize the engineering milestones retrospectively; they are not claims of old Git commits. V0 and V1 contain documented design and validation, V2 includes the retained seven-router dashboard reference, and V3 contains the reconstructed eleven-router dashboard and example automation source. The root's original V3 reference files remain available.
 
+## Download and reproduce the lab
+
+**[Download the complete public repository (ZIP)](https://github.com/baracetamol/ISP-Core-Network-MPLS-Automation/archive/refs/heads/main.zip)** · **[Open the lab reproduction kit](lab-reproduction/)**
+
+The kit provides a practical starting point for an isolated PNETLab environment, plus the documentation and reference applications for the later milestones.
+
+- [V0.0 PNETLab import package](lab-reproduction/baseline/pnetlab/ISP-Core-Network-V0.0-PNETLab.zip) — isolated lab topology.
+- [V0.0 installation and addressing](lab-reproduction/baseline/INSTALL.md) · [Router and switch configs](lab-reproduction/baseline/configs/) · [Validation checklist](lab-reproduction/baseline/VERIFY.md).
+- [V1.0 failover verification and evidence](lab-reproduction/evidence/V1.0/).
+- [V2.0/V3.0 Zabbix and Ansible setup](lab-reproduction/docs/ADVANCED-SETUP.md) · [Automation reference](lab-reproduction/automation/) · [NOC dashboards](lab-reproduction/monitoring/).
+- [V3.0 final technical report (Word)](lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.docx) · [Evidence](lab-reproduction/evidence/) · [File checksums](lab-reproduction/SHA256SUMS).
+
+**Reproduction scope:** V0.0 includes sanitized baseline configurations and topology; a fresh lab import has not been independently executed. V1.0–V3.0 include recorded evidence and reference code, not complete historical deployable snapshots. The latest dual-upstream topology and 13 router exports (11 managed routers plus two upstreams) are still required for a complete V3.0 rebuild. No licensed device images, passwords or live private configuration are distributed.
+
 ## Latest architecture — V3.0
 
 ![Logical network architecture](docs/topology.png)
@@ -46,4 +60,4 @@ An earlier failover test exposed default-route loss; later testing showed PC1 cu
 
 To run the latest reference dashboard on an authorized test host, create a local config.json from dashboard/config.example.json, use a least-privilege Zabbix token, set a unique dashboard password, restrict access, and run `python3 app.py --check` from the dashboard folder before starting the service. Do not commit any local credentials, production exports, Vault material or binary backups.
 
-No full historical router configuration archive or actual V0/V1 source tree is provided. Version-specific documentation reflects the supplied validation records rather than manufactured chronological tags.
+The reproduction kit now includes sanitized baseline publication copies. Version-specific documentation reflects the supplied validation records rather than manufactured chronological tags; complete later-stage router configuration snapshots remain unavailable.

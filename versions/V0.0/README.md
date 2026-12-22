@@ -31,8 +31,15 @@ Source: the 13 December 2026 technical implementation report (document revision 
 
 The upstream ISP and BGP-EDGE were single points of failure. Dual ISP failover was not implemented. Tests after path selection did not establish transition packet loss or exact convergence time. DNS, applications, throughput and backup restoration were not independently validated.
 
-This retrospective record documents verified implementation outcomes; it is not a complete historical configuration or deployable source archive.
+The [lab reproduction kit](../../lab-reproduction/) now includes sanitized baseline source inputs for a new isolated lab. The publication copies are not an exact frozen historical archive; a fresh PNETLab import has not been independently executed.
 
 ## Version files
 - [Baseline link addressing](addressing.csv)
 - [Customer VPN service design](services.md)
+
+## Rebuild V0.0
+
+- [PNETLab import ZIP](../../lab-reproduction/baseline/pnetlab/ISP-Core-Network-V0.0-PNETLab.zip)
+- [Installation guide](../../lab-reproduction/baseline/INSTALL.md)
+- [Router and switch configuration files](../../lab-reproduction/baseline/configs/)
+- [Verification checklist](../../lab-reproduction/baseline/VERIFY.md) and [original evidence](../../lab-reproduction/evidence/V0.0/)

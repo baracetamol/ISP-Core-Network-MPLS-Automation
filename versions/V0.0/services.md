@@ -16,4 +16,4 @@ PE1, PE2 and BGP-EDGE form the baseline VPNv4 mesh. Customer static routes are s
 
 The 13 December report records provider Ethernet MTU 1600 and MPLS MTU 1508. The historical test restored 1500-byte DF connectivity across customer sites. Addressing shown here is the simulated lab plan; the upstream uses a documentation prefix.
 
-No original router exports are included. Rebuild only in an authorized test lab.
+Sanitized baseline configuration copies are available in the [reproduction kit](../../lab-reproduction/baseline/configs/). Rebuild only in an authorized, isolated test lab.

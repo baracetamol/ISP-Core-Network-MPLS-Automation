@@ -1,0 +1,13 @@
+link,endpoint_a,address_a,endpoint_b,address_b,prefix
+ISP-EDGE,ISP ether2,203.0.113.1,BGP-EDGE ether1,203.0.113.2,30
+EDGE-P1,BGP-EDGE ether2,10.0.0.1,P1 ether1,10.0.0.2,30
+EDGE-P2,BGP-EDGE ether3,10.0.0.5,P2 ether1,10.0.0.6,30
+P1-P2,P1 ether2,10.0.0.9,P2 ether2,10.0.0.10,30
+P1-PE1,P1 ether3,10.0.0.13,PE1 ether1,10.0.0.14,30
+P1-PE2,P1 ether4,10.0.0.17,PE2 ether1,10.0.0.18,30
+P2-PE1,P2 ether3,10.0.0.21,PE1 ether2,10.0.0.22,30
+P2-PE2,P2 ether4,10.0.0.25,PE2 ether2,10.0.0.26,30
+PE1-CE1,PE1 ether3,172.16.0.1,CE1 ether1,172.16.0.2,30
+PE1-CE2,PE1 ether4,172.16.0.5,CE2 ether1,172.16.0.6,30
+PE2-CE3,PE2 ether3,172.16.0.9,CE3 ether1,172.16.0.10,30
+PE2-CE4,PE2 ether4,172.16.0.13,CE4 ether1,172.16.0.14,30
