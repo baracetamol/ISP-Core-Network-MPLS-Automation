@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ISP Core Network V2.0 | NOC</title><link rel="stylesheet" href="/style.css"><script defer src="/dashboard.js"></script></head>
+<body><main>
+<header>
+<div class="brand"><div class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div><div class="eyebrow">NETWORK OPERATIONS CENTER</div><h1>ISP CORE <span>NETWORK</span></h1><div class="header-sub">MPLS L3VPN <b>·</b> DUAL UPSTREAM <b>·</b> AS 65000</div></div></div>
+<div class="header-right"><div class="livebox"><span class="connection" id="connection"><i></i> Connecting</span><span id="updated">Waiting for Zabbix</span></div><button id="refresh" title="Refresh live data">↻ <span>Refresh</span></button><button id="fullscreen" title="Toggle NOC TV mode">⛶ <span>TV mode</span></button></div>
+</header>
+<div id="notice" role="status" class="notice" hidden></div>
+<section class="kpis" id="kpis" aria-label="Network health"></section>
+<section class="command-center">
+<article class="panel topology">
+<div class="panel-head"><div><div class="section-kicker">NETWORK MAP</div><h2>Core topology</h2></div><div class="topology-key"><span><i class="dot up"></i>Up</span><span><i class="dot down"></i>Down</span><span><i class="dot unknown"></i>Unknown</span></div></div>
+<div id="topology-map" class="topology-map"><canvas id="link-canvas" aria-label="Network topology links"></canvas><div id="nodes" class="nodes"></div><div class="layer-name layer-1">UPSTREAM</div><div class="layer-name layer-2">EDGE</div><div class="layer-name layer-3">MPLS CORE</div><div class="layer-name layer-4">SERVICE EDGE</div></div>
+<div class="topology-footer"><span>Click a router to inspect its metrics</span><span>Dashed links = not confirmed by SNMP</span></div>
+</article>
+<div class="side-stack">
+<article class="panel upstream"><div class="panel-head"><div><div class="section-kicker">UPSTREAM REDUNDANCY</div><h2>Internet edge</h2></div><span class="small">WAN port status</span></div><div id="upstreams"></div><div class="fine-print">WAN link status does not confirm internet reachability or the active customer path.</div></article>
+<article class="panel resource"><div class="panel-head"><div><div class="section-kicker">ROUTER RESOURCES</div><h2>Utilization</h2></div><span id="gauge-source" class="small">All routers</span></div><div class="gauge-grid" id="gauges"></div></article>
+</div>
+</section>
+<section class="routing-grid" id="protocols"></section>
+<section class="panel traffic-panel">
+<div class="panel-head"><div><div class="section-kicker">PERFORMANCE TELEMETRY</div><h2>Network traffic</h2></div><div class="filters"><label>Device <select id="device"><option value="">All routers</option></select></label><label>Range <select id="range"><option value="3600">Last hour</option><option value="10800">Last 3 hours</option><option value="21600">Last 6 hours</option></select></label></div></div>
+<div id="charts" class="chart-grid"></div>
+</section>
+<details id="routing-history" class="panel history-panel"><summary>Routing protocol history <span>View BGP, OSPF &amp; MPLS LDP trends</span></summary><div id="history-charts" class="chart-grid"></div></details>
+<section class="bottom-row">
+<article class="panel alerts-panel"><div class="panel-head"><div><div class="section-kicker">INCIDENTS</div><h2>Active alerts</h2></div><span id="alert-count" class="small">Zabbix events</span></div><div id="alerts" class="alerts"></div></article>
+<article class="panel inventory"><div class="panel-head"><div><div class="section-kicker">MANAGEMENT</div><h2>Router inventory</h2></div><span class="small">ICMP / SNMP</span></div><div id="routers" class="router-grid"></div></article>
+</section>
+<footer><span>ISP CORE NETWORK V2.0 <b> / </b> ZABBIX 7.0 LTS</span><span>Read-only telemetry · 30s automatic refresh</span></footer>
+</main></body></html>

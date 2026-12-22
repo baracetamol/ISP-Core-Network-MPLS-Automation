@@ -1,0 +1,26 @@
+# V1.0 — Dual ISP & Network Resilience
+
+**Retrospective feature milestone; later acceptance evidence from 22 December 2026.**
+
+This stage extends the single-upstream baseline with a second upstream and border router, while retaining the redundant transport paths and customer VPN design. BGP-EDGE serves the preferred upstream role, and BGP-EDGE2 the backup role.
+
+## Changes from V0.0
+
+- Two upstream-facing WAN interfaces on separate edge routers.
+- Redundant core connectivity via P1 and P2 retained.
+- Route preference and withdrawal behavior refined to support upstream loss.
+- A controlled fault-injection procedure with automatic rollback and primary restoration.
+
+## Recorded verification
+
+An earlier test that disabled the primary edge WAN showed customer network-unreachable responses and absent expected PE default routes. This revealed a real failover problem rather than a successful test.
+
+After corrective routing work, a later Ansible-controlled test confirmed a backup upstream default, armed rollback and simulated the primary failure. A final PC1 screenshot showed replies from the Internet after an observed timeout. The primary restoration procedure was also included.
+
+## Limitations
+
+The final acceptance evidence was obtained during later integration, not on a separately captured V1.0 release date. The exact transition duration, all-site failover, upstream forwarding path for every packet and zero packet loss were not independently established. This is a feature milestone record, not a historical deployable snapshot.
+
+![V1.0 dual-edge logical topology](topology.png)
+
+[Controlled failover verification checklist](failover-verification.md)

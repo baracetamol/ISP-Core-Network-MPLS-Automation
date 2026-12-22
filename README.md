@@ -1,68 +1,49 @@
-# ISP Core Network V3.0
+# ISP Core Network — MPLS, Automation & Monitoring
 
-**Dual-ISP resilience · MPLS L3VPN · Network automation · Live NOC monitoring**
+A service-provider networking portfolio built with MikroTik CHR, PNETLab, Ansible, Zabbix and a custom Python/JavaScript NOC dashboard. The project evolved from a baseline MPLS L3VPN lab into dual-upstream resilience and centralized network operations covering eleven managed routers.
 
-An end-to-end service-provider lab built with MikroTik CHR, PNETLab, Ansible, Zabbix and a custom Python/JavaScript dashboard. The project extends the original ISP core to four customer edges, with management, telemetry and backups across 11 routers.
+## Project versions
+
+| Version | Engineering milestone | Open |
+|---|---|---|
+| V0.0 | ISP core, MPLS L3VPN and isolated customer VPNs | [V0.0 — Foundation](versions/V0.0/) |
+| V1.0 | Dual ISP and network resilience | [V1.0 — Failover](versions/V1.0/) |
+| V2.0 | Network automation and seven-router NOC monitoring | [V2.0 — Automation](versions/V2.0/) |
+| V3.0 | Customer edge integration and scheduled backups | [V3.0 — Advanced operations](versions/V3.0/) |
+
+Each version has its own README and architecture/evidence. The version folders organize the engineering milestones retrospectively; they are not claims of old Git commits. V0 and V1 contain documented design and validation, V2 includes the retained seven-router dashboard reference, and V3 contains the reconstructed eleven-router dashboard and example automation source. The root's original V3 reference files remain available.
+
+## Latest architecture — V3.0
 
 ![Logical network architecture](docs/topology.png)
 
-## Architecture
+- Dual upstream connectivity via BGP-EDGE and BGP-EDGE2.
+- Redundant OSPF/MPLS LDP core.
+- MP-BGP VPNv4 and separate customer VRFs.
+- Four customer edges, centralized device management and live telemetry.
+- Ansible automation, Zabbix and scheduled scoped configuration backups.
 
-- Dual upstream connectivity using two BGP edge routers.
-- Redundant OSPF/MPLS LDP core through P1 and P2.
-- MP-BGP VPNv4 and separate VRF-A / VRF-B customer services on PE routers.
-- Four customer edges connected to PE1 and PE2.
-- Separate AUTO-SRV automation and MON-SRV monitoring roles.
-- SNMPv3, constrained SSH automation, encrypted credentials and scheduled configuration backups.
+## Final verified results
 
-## Verified lab results
-
-| Capability | Result |
+| Metric | Result |
 |---|---:|
 | Centralized inventory | 11/11 |
-| Full telemetry audit | 11/11 |
-| BGP session endpoints | 14/14 |
-| OSPF neighbor endpoints | 18/18 |
-| MPLS LDP neighbor endpoints | 18/18 |
-| Scoped configuration backups / SHA-256 | 11/11 |
-| Protocol monitoring triggers | 32 |
+| Final full telemetry audit | 11/11 |
+| Established BGP session endpoints | 14/14 |
+| Full OSPF neighbor endpoints | 18/18 |
+| Operational MPLS LDP endpoints | 18/18 |
+| Daily scoped backup / SHA-256 verification | 11/11 |
+| Routing-protocol triggers created | 32 |
 
-Controlled failover testing showed customer connectivity recover after the primary WAN interruption. Exact convergence time, all-site failover and restore testing remain outside the verified scope. See [verification record](docs/verification.md).
+An earlier failover test exposed default-route loss; later testing showed PC1 customer connectivity recovery after correction. Full all-site failover timing and an actual backup restoration were not established. This is a validated lab and portfolio—not a production deployment.
 
-## Repository contents
+## Latest reference code
 
-- `dashboard/` — read-only NOC dashboard reference source, reconstructed for the 11-router topology from the earlier dashboard code and the observed V3 changes.
-- `ansible/` — example inventory, collection requirements and non-destructive SSH identity audit.
-- `docs/` — architecture, operations and verification notes.
+- [NOC dashboard](dashboard/)
+- [Ansible inventory and health audit](ansible/)
+- [Operational notes](docs/operations.md)
+- [Verification record](docs/verification.md)
 
-This repository is a sanitized portfolio reference, not a full production configuration or an exact export of the running V3 servers. No live credentials, raw router exports or private backups are included. Validate the reference against your own authorized lab before use.
+To run the latest reference dashboard on an authorized test host, create a local config.json from dashboard/config.example.json, use a least-privilege Zabbix token, set a unique dashboard password, restrict access, and run `python3 app.py --check` from the dashboard folder before starting the service. Do not commit any local credentials, production exports, Vault material or binary backups.
 
-## Run the reference dashboard
-
-On a trusted test host with Python 3 and a reachable Zabbix API:
-
-```bash
-cd dashboard
-cp config.example.json config.json
-chmod 600 config.json
-# Edit config.json locally: set a least-privilege Zabbix API token,
-# verify the API URL, and replace the placeholder dashboard password.
-python3 app.py --check
-python3 app.py
-```
-
-Open http://127.0.0.1:8080 and use username `noc` with your locally configured password. Keep it bound to loopback unless you have set up appropriate protected access. The backend reads existing Zabbix hosts, items and problems; it does not provision those objects. The expected host names must match the lab.
-
-## Run the read-only Ansible audit
-
-```bash
-cd ansible
-ansible-galaxy collection install -r requirements.yml
-ansible-playbook -i inventory.example.ini playbooks/health_audit.yml -k
-```
-
-Replace example addresses where required. Use verified SSH keys and authorized credentials. The installed lab already uses Vault-based authentication; do not upload the real Vault or password files.
-
-## Operational notes
-
-See [operations and handover](docs/operations.md). The lab's observed service roles, schedules and acceptance results are documented without exporting secrets.
+No full historical router configuration archive or actual V0/V1 source tree is provided. Version-specific documentation reflects the supplied validation records rather than manufactured chronological tags.

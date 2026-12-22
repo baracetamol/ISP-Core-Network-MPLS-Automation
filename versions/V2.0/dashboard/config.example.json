@@ -1,0 +1,9 @@
+{
+  "api_url": "http://127.0.0.1/zabbix/api_jsonrpc.php",
+  "api_token": "",
+  "api_user": "",
+  "api_password": "",
+  "dashboard_password": "REPLACE_WITH_A_UNIQUE_PASSWORD",
+  "bind": "127.0.0.1",
+  "port": 8080
+}
