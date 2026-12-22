@@ -1,0 +1,32 @@
+# Local credentials, vault passwords and secrets
+.env
+.env.*
+config.json
+vault.yml
+vault.yml.*
+vault-pass
+*password*
+*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+known_hosts*
+# Sensitive lab exports and artifacts
+backups/
+logs/
+reports/
+*.backup
+*.rsc
+*.raw
+*.log
+*.pcap
+*.pcapng
+*.zip
+*.unl
+__pycache__/
+*.py[cod]
+.venv/
+venv/
