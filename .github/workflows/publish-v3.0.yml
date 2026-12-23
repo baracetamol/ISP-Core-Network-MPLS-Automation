@@ -1,0 +1,80 @@
+name: Publish V3.0 release
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/publish-v3.0.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish-v3-release
+  cancel-in-progress: false
+jobs:
+  verify-and-publish:
+    if: github.repository == 'baracetamol/ISP-Core-Network-MPLS-Automation' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Fetch exact public commit without saving credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git init .
+          git fetch --depth=1 https://github.com/baracetamol/ISP-Core-Network-MPLS-Automation.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Verify package and run offline tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd lab-reproduction
+          sha256sum -c SHA256SUMS
+          sha256sum -c ISP-Core-Network-V3.0-Complete-Deployment-Kit.zip.sha256
+          scratch=$(mktemp -d)
+          trap 'rm -rf -- "$scratch"' EXIT
+          unzip -q ISP-Core-Network-V3.0-Complete-Deployment-Kit.zip -d "$scratch"
+          cd "$scratch"
+          sha256sum -c SHA256SUMS
+          python3 deployment/tests/test_offline.py
+          python3 deployment/tests/test_package.py
+      - name: Publish immutable V3.0 milestone
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo=baracetamol/ISP-Core-Network-MPLS-Automation
+          tag=v3.0.0
+          if gh release view "$tag" --repo "$repo" >/dev/null 2>&1; then
+            echo 'V3.0 release already exists; leaving it unchanged.'
+            exit 0
+          fi
+          cat > "$RUNNER_TEMP/isp-release-notes.md" <<'EOF'
+          ## ISP Core Network V3.0 — Complete Deployment Kit
+          
+          A final, isolated MPLS L3VPN laboratory with dual ISPs, 19 nodes, 13 router references, 11 managed devices, Ansible, Zabbix SNMPv3, the NOC dashboard, protocol telemetry and scheduled scoped backups.
+          
+          ### Download
+          - Complete Deployment Kit and its SHA-256 checksum.
+          - Network-only lab ZIP, final PNETLab import ZIP, technical report PDF and editable Word file.
+          
+          ### Verification
+          The package and offline checks were validated before publication. The original lab demonstrated 11/11 monitored devices and scoped backups. Fresh live deployment, all-site failover timing and separate disaster recovery remain operator sign-off gates; the release is not a production certification.
+          
+          - [Start guide](https://github.com/baracetamol/ISP-Core-Network-MPLS-Automation/blob/v3.0.0/lab-reproduction/deployment/INSTALL.md)
+          - [Live verification and recovery runbook](https://github.com/baracetamol/ISP-Core-Network-MPLS-Automation/blob/v3.0.0/lab-reproduction/deployment/LIVE-VALIDATION.md)
+          - [Version evidence](https://github.com/baracetamol/ISP-Core-Network-MPLS-Automation/tree/v3.0.0/versions)
+          
+          No credentials, vendor images or binary backups are distributed. No new project license is granted.
+          EOF
+          gh release create "$tag" --repo "$repo" --target "$GITHUB_SHA" --title 'V3.0 — Complete Deployment Kit' --notes-file "$RUNNER_TEMP/isp-release-notes.md" --latest \
+            lab-reproduction/ISP-Core-Network-V3.0-Complete-Deployment-Kit.zip \
+            lab-reproduction/ISP-Core-Network-V3.0-Complete-Deployment-Kit.zip.sha256 \
+            lab-reproduction/V3.0/ISP-Core-Network-V3.0-Network-Lab.zip \
+            lab-reproduction/V3.0/pnetlab/ISP-Core-Network-V3.0-PNETLab.zip \
+            lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.pdf \
+            lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.docx
