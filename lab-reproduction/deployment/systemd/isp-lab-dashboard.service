@@ -1,0 +1,10 @@
+[Unit]
+Description=ISP V3 read-only NOC dashboard
+[Service]
+Type=simple
+UMask=0077
+ExecStart=/usr/bin/python3 %h/.local/share/isp-lab-mon/dashboard/app.py --config %h/.config/isp-lab/dashboard.json
+Restart=on-failure
+RestartSec=10
+[Install]
+WantedBy=default.target

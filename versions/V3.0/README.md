@@ -29,6 +29,8 @@ See [verification](verification.md) and [operations](operations.md). The reposit
 
 ## Version files
 
+- **[Download V3.0 Complete Deployment Kit (ZIP)](../../lab-reproduction/ISP-Core-Network-V3.0-Complete-Deployment-Kit.zip)** and [full deployment guide](../../lab-reproduction/deployment/INSTALL.md). Offline-checked reproduction scripts; fresh lab validation remains required.
+
 - [Eleven-router dashboard reference](dashboard/)
 - [Ansible example inventory and read-only audit](ansible/)
 

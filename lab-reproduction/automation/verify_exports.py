@@ -12,17 +12,19 @@ ALLOWED_ERRORS = {'/interface/bridge/calea', '/ip/firewall/calea'}
 MARKER = 'ISP-SCOPED-EXPORT-END'
 
 def export_body(data, host):
+    if any(ord(c) < 32 and c not in "\n\r\t" for c in data):
+        raise ValueError("unexpected terminal control codes")
     lines = data.splitlines()
     start = next((i for i, line in enumerate(lines)
                   if re.match(r'^#.*RouterOS\b', line)), None)
     if start is None or not lines or lines[-1].strip() != MARKER:
         raise ValueError('missing header or completion marker')
     body = '\n'.join(lines[start:-1]) + '\n'
-    if '-- [Q' in body or '\x1b' in body or '\x00' in body:
+    if '-- [Q' in body or any(ord(c) < 32 and c not in '\n\t' for c in body):
         raise ValueError('unexpected pager/control codes')
-    if not re.search(r'(?m)^/ip address\s*$', body):
+    if not re.search(r'(?m)^/ip address(?:[ \t]+add\b|[ \t]*$)', body):
         raise ValueError('missing IP address section')
-    if not re.search(r'(?m)^/system identity\s*\nset name="?'
+    if not re.search(r'(?m)^/system identity(?:[ \t]*\n[ \t]*|[ \t]+)set[ \t]+name="?'
                      + re.escape(host) + r'"?\s*$', body):
         raise ValueError('missing matching identity')
     errors = re.findall(r'^\s*#error exporting\s+(\S+)\s*$', body, re.M | re.I)
@@ -52,6 +54,7 @@ def main():
     if len(originals) != len(HOSTS):
         raise SystemExit('incomplete backup; no completion marker written')
     scope = ('Private scoped RouterOS text exports. CALEA sections may be unavailable.\n'
+             'Terminal-wrapped text may need repair; do not directly import.\n'
              'No binary recovery, secret completeness or restore test is claimed.\n')
     files = {host + '.rsc': data.encode() for host, data in originals.items()}
     files['BACKUP_SCOPE.txt'] = scope.encode()

@@ -1,4 +1,6 @@
 # V1.0–V3.0 advanced operations reference
+
+For the full V3.0 reproduction implementation, use the [complete deployment runbook](../deployment/INSTALL.md) and [downloadable kit](../ISP-Core-Network-V3.0-Complete-Deployment-Kit.zip). The following material remains historical/reference context.
 This guide documents the later functionality. The portfolio contains actual dated verification evidence, and the [final V3.0 network lab package](../V3.0/) now includes the dual-upstream PNETLab topology and all 13 sanitized router configuration extracts. Do not use the V0.0 import as a complete V3.0 deployment.
 
 ## V1.0 - dual ISP

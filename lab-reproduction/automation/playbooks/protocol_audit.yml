@@ -1,0 +1,18 @@
+---
+- name: Collect raw live routing neighbor state
+  hosts: BGP-EDGE:BGP-EDGE2:P1:P2:PE1:PE2
+  gather_facts: false
+  tasks:
+    - name: Read core neighbor state
+      community.routeros.command:
+        commands: "{{ ['/routing ospf neighbor print detail without-paging', '/mpls ldp neighbor print detail without-paging'] + (['/routing bgp session print detail without-paging'] if inventory_hostname in ['BGP-EDGE','BGP-EDGE2','PE1','PE2'] else []) }}"
+      register: result
+      changed_when: false
+      no_log: true
+    - name: Store private raw results
+      ansible.builtin.copy:
+        dest: "{{ collection_dir }}/{{ inventory_hostname }}.json"
+        content: "{{ result.stdout | to_json }}"
+        mode: '0600'
+      delegate_to: localhost
+      no_log: true

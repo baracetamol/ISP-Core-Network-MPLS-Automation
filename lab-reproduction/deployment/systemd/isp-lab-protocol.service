@@ -1,0 +1,7 @@
+[Unit]
+Description=ISP lab protocol
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=%h/.local/share/isp-lab/scripts/run-protocol.sh
+TimeoutStartSec=900

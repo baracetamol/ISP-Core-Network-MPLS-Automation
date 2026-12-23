@@ -11,6 +11,8 @@ Companion to the [versioned portfolio](https://github.com/baracetamol/ISP-Core-N
 
 ## Start here — latest V3.0
 
+- **[Download V3.0 Complete Deployment Kit (ZIP)](ISP-Core-Network-V3.0-Complete-Deployment-Kit.zip)** — includes the network, server bootstrap, telemetry, and schedules. [Start the deployment runbook](deployment/INSTALL.md).
+
 - [Download V3.0 network lab ZIP](V3.0/ISP-Core-Network-V3.0-Network-Lab.zip)
 - [PNETLab import ZIP](V3.0/pnetlab/ISP-Core-Network-V3.0-PNETLab.zip) · [installation guide](V3.0/INSTALL.md) · [router configurations](V3.0/configs/) · [addressing and port map](V3.0/port-map.csv)
 - [Verification](V3.0/VERIFY.md) · [publication changes](V3.0/PUBLICATION-CHANGES.md) · [complete V3.0 network source](V3.0/)

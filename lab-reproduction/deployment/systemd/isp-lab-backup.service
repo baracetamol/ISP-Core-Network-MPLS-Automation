@@ -1,0 +1,7 @@
+[Unit]
+Description=ISP lab backup
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=%h/.local/share/isp-lab/scripts/run-backup.sh
+TimeoutStartSec=900

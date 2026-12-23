@@ -15,6 +15,10 @@ Each version has its own README and architecture/evidence. The version folders o
 
 ## Download and reproduce the lab
 
+**[Download V3.0 Complete Deployment Kit (ZIP)](lab-reproduction/ISP-Core-Network-V3.0-Complete-Deployment-Kit.zip)** · [Full deployment runbook](lab-reproduction/deployment/INSTALL.md) · [Acceptance checklist](lab-reproduction/deployment/ACCEPTANCE.md).
+
+Includes the final PNETLab topology, 13 router configuration references, Ansible setup for AUTO-SRV, Zabbix provisioning for MON-SRV, routing-protocol collection, dashboard, and daily backup/retention services. New scripts are reproduction references checked offline, not a live server clone or independently validated fresh deployment.
+
 **[Download the complete public repository (ZIP)](https://github.com/baracetamol/ISP-Core-Network-MPLS-Automation/archive/refs/heads/main.zip)** · **[Open the lab reproduction kit](lab-reproduction/)**
 
 The kit provides both the original single-upstream baseline and the final dual-upstream V3.0 network inputs, plus the documentation and reference applications for centralized operations.

@@ -1,0 +1,7 @@
+[Unit]
+Description=ISP lab retention
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=/usr/bin/python3 %h/.local/share/isp-lab/scripts/retention.py --apply
+TimeoutStartSec=900
