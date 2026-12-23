@@ -28,7 +28,7 @@ The topology and exports were captured from the original final lab. Public copie
 - [V0.0 technical screenshots](evidence/V0.0/)
 - [V1.0 actual failover terminal capture](evidence/V1.0/controlled-failover.webp)
 - [V1.0 visual case study](evidence/V1.0/V1.0-failover-carousel.pdf)
-- [V3.0 final report](docs/ISP-Core-Network-V3-Final-Report.docx)
+- [V3.0 final technical report (PDF)](docs/ISP-Core-Network-V3-Final-Report.pdf) · [Editable Word report](docs/ISP-Core-Network-V3-Final-Report.docx)
 - [V3.0 verification](docs/verification.md)
 - [V3.0 operations](docs/operations.md)
 

@@ -27,7 +27,7 @@ The final PNETLab export has 19 virtual devices, including 13 routers (11 manage
 - [V0.0 installation and addressing](lab-reproduction/baseline/INSTALL.md) · [Router and switch configs](lab-reproduction/baseline/configs/) · [Validation checklist](lab-reproduction/baseline/VERIFY.md).
 - [V1.0 failover verification and evidence](lab-reproduction/evidence/V1.0/).
 - [V2.0/V3.0 Zabbix and Ansible setup](lab-reproduction/docs/ADVANCED-SETUP.md) · [Automation reference](lab-reproduction/automation/) · [NOC dashboards](lab-reproduction/monitoring/).
-- [V3.0 final technical report (Word)](lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.docx) · [Evidence](lab-reproduction/evidence/) · [File checksums](lab-reproduction/SHA256SUMS).
+- [V3.0 final technical report (PDF)](lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.pdf) · [Editable Word report](lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.docx) · [Evidence](lab-reproduction/evidence/) · [File checksums](lab-reproduction/SHA256SUMS).
 
 **Reproduction scope:** V0.0 and V3.0 now include sanitized topology and router configuration inputs. The V3.0 source is the 22 December 2026 final lab export, with all 11 scoped managed-router checksums verified and two separately supplied upstream exports. V1.0 and V2.0 remain documented milestone records, not frozen historical source trees. A clean installation and full restore have not been independently executed. The V3.0 import references isolate external connections, defer credential setup and scheduled jobs, and reuse baseline switch/PC examples. See [publication changes](lab-reproduction/V3.0/PUBLICATION-CHANGES.md). No licensed device images, passwords, original Ubuntu VM images or full private server configurations are distributed.
 

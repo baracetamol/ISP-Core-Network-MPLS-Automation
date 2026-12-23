@@ -38,7 +38,7 @@ See [verification](verification.md) and [operations](operations.md). The reposit
 - [Advanced setup guide](../../lab-reproduction/docs/ADVANCED-SETUP.md)
 - [Eleven-router monitoring reference](../../lab-reproduction/monitoring/V3.0-dashboard/)
 - [Scoped backup and read-only automation reference](../../lab-reproduction/automation/)
-- [Final technical report (Word)](../../lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.docx)
+- [Final technical report (PDF)](../../lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.pdf) · [Editable Word report](../../lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.docx)
 
 ### Final network source — 22 December 2026
 
