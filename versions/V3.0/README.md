@@ -23,7 +23,7 @@ The four CE routers were integrated into the centralized management scope while 
 
 The daily exports intentionally exclude sensitive data and the unsupported CALEA export sections. They are scoped configuration exports, not complete disaster-recovery images. Full restoration, offsite backup recovery and wider failover testing remain future work.
 
-See [verification](verification.md) and [operations](operations.md). The repository contains reference code and example inventory, not full private live-router configurations.
+See [verification](verification.md) and [operations](operations.md). The repository contains reference code and example inventory plus sanitized final network configuration extracts; it excludes private credentials, raw binary backups and complete server images.
 
 ![V3.0 logical topology](topology.png)
 
@@ -40,4 +40,11 @@ See [verification](verification.md) and [operations](operations.md). The reposit
 - [Scoped backup and read-only automation reference](../../lab-reproduction/automation/)
 - [Final technical report (Word)](../../lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.docx)
 
-A complete fresh V3.0 build still requires the latest 11 managed-router exports, two upstream-router exports and final topology. The report records original lab results; it is not a new deployment test.
+### Final network source — 22 December 2026
+
+- [Download V3.0 network lab ZIP](../../lab-reproduction/V3.0/ISP-Core-Network-V3.0-Network-Lab.zip)
+- [PNETLab import ZIP](../../lab-reproduction/V3.0/pnetlab/ISP-Core-Network-V3.0-PNETLab.zip) · [installation manual](../../lab-reproduction/V3.0/INSTALL.md)
+- [13 router config references](../../lab-reproduction/V3.0/configs/) · [13 sanitized observed snapshots](../../lab-reproduction/V3.0/snapshots/)
+- [Port map](../../lab-reproduction/V3.0/port-map.csv) · [addressing](../../lab-reproduction/V3.0/addressing.csv) · [publication changes](../../lab-reproduction/V3.0/PUBLICATION-CHANGES.md)
+
+Included are 19 PNETLab nodes, 26 network segments and 49 connected interfaces. All 13 router identities match the final topology; the supplied manifest verifies the 11 managed-router exports and scope file. The two upstream exports were supplied separately. The setup is isolated by default and requires manual credential, management VM and authorized upstream configuration. A new deployment has not been executed; the report records original lab results. The switch/VPCS files are baseline examples and Linux/Zabbix components remain reference source rather than full server images.

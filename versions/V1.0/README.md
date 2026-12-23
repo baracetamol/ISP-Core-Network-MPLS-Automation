@@ -31,4 +31,4 @@ The final acceptance evidence was obtained during later integration, not on a se
 - [Failover evidence and visual case study](../../lab-reproduction/evidence/V1.0/)
 - [Advanced setup guide](../../lab-reproduction/docs/ADVANCED-SETUP.md)
 
-The later dual-upstream router configurations and topology are not yet included.
+The [final V3.0 dual-upstream lab source](../../lab-reproduction/V3.0/) is now included for rebuilding the later integrated network; it is not a separately captured V1.0 snapshot.

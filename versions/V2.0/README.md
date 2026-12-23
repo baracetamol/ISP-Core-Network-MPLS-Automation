@@ -44,3 +44,5 @@ At this management milestone, CE1–CE4 were customer service devices but not ye
 - [Zabbix and Ansible setup](../../lab-reproduction/docs/ADVANCED-SETUP.md)
 - [Seven-router dashboard reference](../../lab-reproduction/monitoring/V2.0-dashboard/)
 - [Baseline lab installation](../../lab-reproduction/baseline/INSTALL.md)
+
+- [Final V3.0 network lab](../../lab-reproduction/V3.0/) — later integrated topology and configurations, not a frozen V2.0 snapshot.

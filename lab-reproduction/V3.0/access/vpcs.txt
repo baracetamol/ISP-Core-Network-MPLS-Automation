@@ -1,0 +1,16 @@
+# Apply each pair of commands at the named VPCS console; do not paste the headings.
+# PC1
+ip 192.168.10.100/24 192.168.10.1
+save
+
+# PC2
+ip 192.168.30.100/24 192.168.30.1
+save
+
+# PC3
+ip 192.168.20.100/24 192.168.20.1
+save
+
+# PC4
+ip 192.168.40.100/24 192.168.40.1
+save

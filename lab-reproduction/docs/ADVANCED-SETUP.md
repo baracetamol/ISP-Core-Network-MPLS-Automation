@@ -1,5 +1,5 @@
 # V1.0–V3.0 advanced operations reference
-This guide documents the later functionality. The portfolio contains actual dated verification evidence, but the latest dual-upstream PNETLab file and router exports are not yet included. Do not use the V0.0 import as a complete V3.0 deployment.
+This guide documents the later functionality. The portfolio contains actual dated verification evidence, and the [final V3.0 network lab package](../V3.0/) now includes the dual-upstream PNETLab topology and all 13 sanitized router configuration extracts. Do not use the V0.0 import as a complete V3.0 deployment.
 
 ## V1.0 - dual ISP
 The later topology has ISP1, ISP2, BGP-EDGE, BGP-EDGE2, P1, P2, PE1, PE2 and four CEs. NOC-RTR provides management transit. Both edges connect to both P routers. Consult [failover evidence](../evidence/V1.0/verification.md). The later test showed active PE defaults during simulated primary loss and PC1 Internet connectivity recovery, not zero packet loss or full all-site validation.
@@ -25,4 +25,4 @@ The seven above plus CE1–CE4 (11 managed routers). The two simulated upstream 
 ### Final testing
 Run the audit and verify SNMP/ICMP telemetry for all intended routers. Inspect expected BGP/OSPF/LDP endpoints (14/18/18 in the original lab). Configure alert triggers, validate a controlled event and restore. Test backup restoration only on a disposable clone using separate secure backups. See the [final technical report](ISP-Core-Network-V3-Final-Report.docx).
 
-The reference application and scripts do not automatically set up routing, VRFs, management leaks or full Zabbix configuration. The latest running configs are needed to reproduce those details exactly.
+The reference application and scripts do not automatically set up routing, VRFs, management leaks or full Zabbix configuration. Use the [V3.0 installation guide](../V3.0/INSTALL.md) and [router configuration reference](../V3.0/configs/) for the original network-specific routing and VRF behavior. A fresh import has not yet been executed; original server images and Zabbix data are not distributed.

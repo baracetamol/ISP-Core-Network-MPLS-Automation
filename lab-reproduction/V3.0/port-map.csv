@@ -1,0 +1,50 @@
+node,pnetlab_interface,routeros_interface,network_id,network_name,configured_ipv4,link_role
+P1,eth1,ether1-EDGE,3,BGP-EDGEiface_1,10.0.0.2/30,internal
+P1,eth2,ether2-P2,5,P1iface_1,10.0.0.9/30,internal
+P1,eth3,ether3-PE1,6,PE1iface_0,10.0.0.13/30,internal
+P1,eth4,ether4-PE2,7,PE2iface_0,10.0.0.17/30,internal
+P1,eth5,ether5-EDGE2,23,BGP-EDGE2iface_1,10.0.0.30/30,internal
+P2,eth1,ether1-EDGE,4,BGP-EDGEiface_2,10.0.0.6/30,internal
+P2,eth2,ether2-P1,5,P1iface_1,10.0.0.10/30,internal
+P2,eth3,ether3-PE1,8,P2iface_2,10.0.0.21/30,internal
+P2,eth4,ether4-PE2,9,PE2iface_1,10.0.0.25/30,internal
+P2,eth5,ether5-EDGE2,24,BGP-EDGE2iface_2,10.0.0.34/30,internal
+PE1,eth1,ether1-P1,6,PE1iface_0,10.0.0.14/30,internal
+PE1,eth2,ether2-P2,8,P2iface_2,10.0.0.22/30,internal
+PE1,eth3,ether3-CE1,10,CE1iface_0,172.16.0.1/30,internal
+PE1,eth4,ether4-CE2,11,CE2iface_0,172.16.0.5/30,internal
+PE2,eth1,ether1-P1,7,PE2iface_0,10.0.0.18/30,internal
+PE2,eth2,ether2-P2,9,PE2iface_1,10.0.0.26/30,internal
+PE2,eth3,ether3-CE3,12,CE3iface_0,172.16.0.9/30,internal
+PE2,eth4,ether4-CE4,13,CE4iface_0,172.16.0.13/30,internal
+CE1,eth1,ether1-PE1,10,CE1iface_0,172.16.0.2/30,internal
+CE1,eth2,ether2-LAN,14,SW1iface_0,192.168.10.1/24,internal
+CE2,eth1,ether1-PE1,11,CE2iface_0,172.16.0.6/30,internal
+CE2,eth2,ether2-LAN,15,SW2iface_0,192.168.30.1/24,internal
+CE3,eth1,ether1-PE2,12,CE3iface_0,172.16.0.10/30,internal
+CE3,eth2,ether2-LAN,18,PC3iface_0,192.168.20.1/24,internal
+CE4,eth1,ether1-PE2,13,CE4iface_0,172.16.0.14/30,internal
+CE4,eth2,ether2-LAN,19,PC4iface_0,192.168.40.1/24,internal
+BGP-EDGE,eth1,ether1-ISP,2,BGP-EDGEiface_0,203.0.113.2/30,internal
+BGP-EDGE,eth2,ether2-P1,3,BGP-EDGEiface_1,10.0.0.1/30,internal
+BGP-EDGE,eth3,ether3-P2,4,BGP-EDGEiface_2,10.0.0.5/30,internal
+BGP-EDGE,eth4,ether4-NOC,20,NOC-RTRiface_0,10.100.0.1/30,internal
+ISP,eth1,ether1-WAN,1,ISOLATED-WAN-ISP,DHCP (local authorized segment),external placeholder
+ISP,eth2,ether2-EDGE,2,BGP-EDGEiface_0,203.0.113.1/30,internal
+SW1,e0/0,,14,SW1iface_0,,internal
+SW1,e0/1,,16,PC1iface_0,,internal
+SW2,e0/0,,15,SW2iface_0,,internal
+SW2,e0/1,,17,PC2iface_0,,internal
+PC1,eth0,,16,PC1iface_0,192.168.10.100/24 (baseline example),internal
+PC2,eth0,,17,PC2iface_0,192.168.30.100/24 (baseline example),internal
+PC3,eth0,,18,PC3iface_0,192.168.20.100/24 (baseline example),internal
+PC4,eth0,,19,PC4iface_0,192.168.40.100/24 (baseline example),internal
+NOC-RTR,eth1,ether1,20,NOC-RTRiface_0,10.100.0.2/30,internal
+NOC-RTR,eth2,ether2,25,BGP-EDGE2iface_3,10.100.0.6/30,internal
+NOC-RTR,eth3,ether3,21,ISOLATED-MANAGEMENT,DHCP (local authorized segment),external placeholder
+ISP2,eth1,ether1-WAN,26,ISOLATED-WAN-ISP2,DHCP (local authorized segment),external placeholder
+ISP2,eth2,ether2-EDGE2,22,ISP2iface_1,198.51.100.1/30,internal
+BGP-EDGE2,eth1,ether1-ISP2,22,ISP2iface_1,198.51.100.2/30,internal
+BGP-EDGE2,eth2,ether2-P1,23,BGP-EDGE2iface_1,10.0.0.29/30,internal
+BGP-EDGE2,eth3,ether3-P2,24,BGP-EDGE2iface_2,10.0.0.33/30,internal
+BGP-EDGE2,eth4,ether4-NOC,25,BGP-EDGE2iface_3,10.100.0.5/30,internal

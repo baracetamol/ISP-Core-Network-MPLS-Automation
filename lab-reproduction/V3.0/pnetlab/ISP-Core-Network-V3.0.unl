@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lab name="ISP Core Network V3.0 - isolated laboratory" version="1" scripttimeout="300" password="" author="" countdown="60" darkmode="" mode3d="" nogrid="" joinable="2" joinable_emails="" openable="2" openable_emails="" editable="2" editable_emails="" multi_config_active="">
+  <topology>
+    <nodes>
+      <node id="1" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1167" name="P1" top="414" size="0" console="telnet" ethernet="5" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="c24734e2-bb87-517f-b582-2d7afc836412" firstmac="02:56:30:00:01:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="3" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="5" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="2" name="eth3" type="ethernet" network_id="6" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="3" name="eth4" type="ethernet" network_id="7" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="4" name="eth5" type="ethernet" network_id="23" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="2" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1404" name="P2" top="417" size="0" console="telnet" ethernet="5" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="17a21db9-b446-536e-a8b7-f7084ae1c3dc" firstmac="02:56:30:00:02:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="4" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="5" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="2" name="eth3" type="ethernet" network_id="8" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="3" name="eth4" type="ethernet" network_id="9" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="4" name="eth5" type="ethernet" network_id="24" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="3" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="978" name="PE1" top="573" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="3326d5ee-4d9a-55b8-9ba5-9207997a0f36" firstmac="02:56:30:00:03:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="6" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="8" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="2" name="eth3" type="ethernet" network_id="10" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="3" name="eth4" type="ethernet" network_id="11" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="4" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1584" name="PE2" top="573" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="e34cf5fc-1b1e-5b7b-8844-859f3556cc94" firstmac="02:56:30:00:04:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="7" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="9" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="2" name="eth3" type="ethernet" network_id="12" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="3" name="eth4" type="ethernet" network_id="13" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="5" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="786" name="CE1" top="834" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="3883aa89-3d31-5218-98ad-14343b80b528" firstmac="02:56:30:00:05:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="10" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="14" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="6" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1146" name="CE2" top="834" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="5a6c363e-a9cf-5e4e-a4c6-d39069ac28ff" firstmac="02:56:30:00:06:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="11" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="15" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="7" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1440" name="CE3" top="837" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="a14acea2-de64-5145-aa40-5ffc735af078" firstmac="02:56:30:00:07:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="12" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="18" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="8" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1704" name="CE4" top="840" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="94e0e45a-f89d-52e9-9da3-1449fc46ccac" firstmac="02:56:30:00:08:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="13" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="19" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="9" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1272" name="BGP-EDGE" top="300" size="0" console="telnet" ethernet="6" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="3c70bcd8-f48c-5384-931f-794b9b5aa474" firstmac="02:56:30:00:09:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="2" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="3" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="2" name="eth3" type="ethernet" network_id="4" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="3" name="eth4" type="ethernet" network_id="20" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="10" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1290" name="ISP" top="174" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="2c991e6b-94ab-535a-ac8d-c68587fb5753" firstmac="02:56:30:00:0a:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="2" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="11" type="iol" template="iol" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="L2-ADVENTERPRISEK9-M-15.2-20150703.bin" left="786" name="SW1" top="1029" size="0" console="" ethernet="1" nvram="1024" ram="1024" serial="0" idlepc="0x0" cpu="0" cpulimit="1" iol_options="" keepalive="0">
+        <interface id="0" name="e0/0" type="ethernet" network_id="14" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="16" name="e0/1" type="ethernet" network_id="16" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="12" type="iol" template="iol" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="L2-ADVENTERPRISEK9-M-15.2-20150703.bin" left="1149" name="SW2" top="1026" size="0" console="" ethernet="1" nvram="1024" ram="1024" serial="0" idlepc="0x0" cpu="0" cpulimit="1" iol_options="" keepalive="0">
+        <interface id="0" name="e0/0" type="ethernet" network_id="15" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="16" name="e0/1" type="ethernet" network_id="17" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="13" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="786" name="PC1" top="1158" size="0" console="" ethernet="1" nvram="1024" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="16" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="14" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="1152" name="PC2" top="1152" size="0" console="" ethernet="1" nvram="1024" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="17" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="15" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="1443" name="PC3" top="1134" size="0" console="" ethernet="1" nvram="1024" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="18" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="16" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="1716" name="PC4" top="1137" size="0" console="" ethernet="1" nvram="1024" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="19" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="17" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1791" name="NOC-RTR" top="147" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="7df153b5-2ea3-5ebe-aadc-09a29831b272" firstmac="02:56:30:00:11:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="20" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="25" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="2" name="eth3" type="ethernet" network_id="21" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="18" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1560" name="ISP2" top="129" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="d69703ca-8704-5bb9-a0fb-18a9f4093036" firstmac="02:56:30:00:12:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="26" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="22" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+      <node id="19" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-7.6" left="1536" name="BGP-EDGE2" top="297" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="8d5f5a38-351c-56e5-a89c-2f628398cc7b" firstmac="02:56:30:00:13:00" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="22" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="1" name="eth2" type="ethernet" network_id="23" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="2" name="eth3" type="ethernet" network_id="24" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+        <interface id="3" name="eth4" type="ethernet" network_id="25" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" />
+      </node>
+    </nodes>
+    <networks>
+      <network id="1" type="bridge" name="ISOLATED-WAN-ISP" left="1290" top="96" visibility="1" icon="cloud.png" size="" />
+      <network id="2" type="bridge" name="BGP-EDGEiface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="3" type="bridge" name="BGP-EDGEiface_1" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="4" type="bridge" name="BGP-EDGEiface_2" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="5" type="bridge" name="P1iface_1" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="6" type="bridge" name="PE1iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="7" type="bridge" name="PE2iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="8" type="bridge" name="P2iface_2" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="9" type="bridge" name="PE2iface_1" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="10" type="bridge" name="CE1iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="11" type="bridge" name="CE2iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="12" type="bridge" name="CE3iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="13" type="bridge" name="CE4iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="14" type="bridge" name="SW1iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="15" type="bridge" name="SW2iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="16" type="bridge" name="PC1iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="17" type="bridge" name="PC2iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="18" type="bridge" name="PC3iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="19" type="bridge" name="PC4iface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="20" type="bridge" name="NOC-RTRiface_0" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="21" type="bridge" name="ISOLATED-MANAGEMENT" left="1935" top="93" visibility="1" icon="Server Red.png" size="" />
+      <network id="22" type="bridge" name="ISP2iface_1" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="23" type="bridge" name="BGP-EDGE2iface_1" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="24" type="bridge" name="BGP-EDGE2iface_2" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="25" type="bridge" name="BGP-EDGE2iface_3" left="0" top="0" visibility="0" icon="lan.png" size="" />
+      <network id="26" type="bridge" name="ISOLATED-WAN-ISP2" left="1557" top="57" visibility="1" icon="cloud.png" size="" />
+    </networks>
+  </topology>
+</lab>

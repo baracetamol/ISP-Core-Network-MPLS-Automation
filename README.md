@@ -17,7 +17,11 @@ Each version has its own README and architecture/evidence. The version folders o
 
 **[Download the complete public repository (ZIP)](https://github.com/baracetamol/ISP-Core-Network-MPLS-Automation/archive/refs/heads/main.zip)** · **[Open the lab reproduction kit](lab-reproduction/)**
 
-The kit provides a practical starting point for an isolated PNETLab environment, plus the documentation and reference applications for the later milestones.
+The kit provides both the original single-upstream baseline and the final dual-upstream V3.0 network inputs, plus the documentation and reference applications for centralized operations.
+
+**[Download V3.0 network lab ZIP](lab-reproduction/V3.0/ISP-Core-Network-V3.0-Network-Lab.zip)** · [V3.0 PNETLab import ZIP](lab-reproduction/V3.0/pnetlab/ISP-Core-Network-V3.0-PNETLab.zip) · [V3.0 setup guide](lab-reproduction/V3.0/INSTALL.md) · [13 router configs](lab-reproduction/V3.0/configs/).
+
+The final PNETLab export has 19 virtual devices, including 13 routers (11 managed and two simulated upstreams), 2 switches and 4 PCs. It retains all 49 connected interfaces and 26 network segments, with the external attachments isolated by default. The two Ubuntu management servers are provisioned separately.
 
 - [V0.0 PNETLab import package](lab-reproduction/baseline/pnetlab/ISP-Core-Network-V0.0-PNETLab.zip) — isolated lab topology.
 - [V0.0 installation and addressing](lab-reproduction/baseline/INSTALL.md) · [Router and switch configs](lab-reproduction/baseline/configs/) · [Validation checklist](lab-reproduction/baseline/VERIFY.md).
@@ -25,7 +29,7 @@ The kit provides a practical starting point for an isolated PNETLab environment,
 - [V2.0/V3.0 Zabbix and Ansible setup](lab-reproduction/docs/ADVANCED-SETUP.md) · [Automation reference](lab-reproduction/automation/) · [NOC dashboards](lab-reproduction/monitoring/).
 - [V3.0 final technical report (Word)](lab-reproduction/docs/ISP-Core-Network-V3-Final-Report.docx) · [Evidence](lab-reproduction/evidence/) · [File checksums](lab-reproduction/SHA256SUMS).
 
-**Reproduction scope:** V0.0 includes sanitized baseline configurations and topology; a fresh lab import has not been independently executed. V1.0–V3.0 include recorded evidence and reference code, not complete historical deployable snapshots. The latest dual-upstream topology and 13 router exports (11 managed routers plus two upstreams) are still required for a complete V3.0 rebuild. No licensed device images, passwords or live private configuration are distributed.
+**Reproduction scope:** V0.0 and V3.0 now include sanitized topology and router configuration inputs. The V3.0 source is the 22 December 2026 final lab export, with all 11 scoped managed-router checksums verified and two separately supplied upstream exports. V1.0 and V2.0 remain documented milestone records, not frozen historical source trees. A clean installation and full restore have not been independently executed. The V3.0 import references isolate external connections, defer credential setup and scheduled jobs, and reuse baseline switch/PC examples. See [publication changes](lab-reproduction/V3.0/PUBLICATION-CHANGES.md). No licensed device images, passwords, original Ubuntu VM images or full private server configurations are distributed.
 
 ## Latest architecture — V3.0
 
@@ -60,4 +64,4 @@ An earlier failover test exposed default-route loss; later testing showed PC1 cu
 
 To run the latest reference dashboard on an authorized test host, create a local config.json from dashboard/config.example.json, use a least-privilege Zabbix token, set a unique dashboard password, restrict access, and run `python3 app.py --check` from the dashboard folder before starting the service. Do not commit any local credentials, production exports, Vault material or binary backups.
 
-The reproduction kit now includes sanitized baseline publication copies. Version-specific documentation reflects the supplied validation records rather than manufactured chronological tags; complete later-stage router configuration snapshots remain unavailable.
+The reproduction kit now includes both sanitized baseline publication copies and the final V3.0 topology and 13 router exports. Version-specific documentation reflects the supplied validation records rather than manufactured chronological tags.
