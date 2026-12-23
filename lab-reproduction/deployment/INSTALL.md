@@ -131,7 +131,7 @@ systemctl --user list-timers 'isp-lab-*'
 journalctl --user -u isp-lab-backup.service -n 40 --no-pager
 ```
 
-Backup: 02:00 EAT daily. Retention: 03:30 EAT daily; deletes only completed matching sets older than 30 days, always preserves the newest, and shares a lock with backup. Failed/incomplete sets are retained for manual review. Protocol sampling: every five minutes. Enable lingering on each VM only if desired for service operation without a login: `sudo loginctl enable-linger "$USER"`. Check previous cron/systemd schedules to avoid duplicates. Do not delete unrelated jobs. Run a controlled [failover test](FAILOVER.md) and [acceptance checklist](ACCEPTANCE.md).
+Backup: 02:00 EAT daily. Retention: 03:30 EAT daily; deletes only completed matching sets older than 30 days, always preserves the newest, and shares a lock with backup. Failed/incomplete sets are retained for manual review. Protocol sampling: every five minutes. Enable lingering on each VM only if desired for service operation without a login: `sudo loginctl enable-linger "$USER"`. Check previous cron/systemd schedules to avoid duplicates. Do not delete unrelated jobs. Run a controlled [failover test](FAILOVER.md) and [acceptance checklist](ACCEPTANCE.md), using the [live validation and disaster-recovery sign-off](LIVE-VALIDATION.md).
 
 After successful bootstrap, remove plaintext router credential copies from the temporary transfer locations and from the generated bootstrap directory when no longer needed; retain encrypted vault, protected SNMP material as needed, and locally protected tokens. Safely rotate any accidentally disclosed secrets. Never add operational artifacts to the public repository.
 

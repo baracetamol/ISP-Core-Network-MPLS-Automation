@@ -2,7 +2,7 @@
 
 A clean-room, credential-free deployment companion for the captured ISP MPLS L3VPN network. The original final lab had 19 PNETLab nodes (13 CHR, 2 IOL, 4 VPCS), two external Ubuntu servers and 11 managed routers. This kit packages the topology, addressing, router configuration references, Ansible bootstrap, Zabbix server setup, protocol collection, telemetry dashboard and scheduled configuration backups.
 
-**Start with [INSTALL.md](INSTALL.md).** See [network import](../V3.0/INSTALL.md), [verification](../V3.0/VERIFY.md), [controlled failover](FAILOVER.md) and [deployment acceptance](ACCEPTANCE.md).
+**Start with [INSTALL.md](INSTALL.md).** See [network import](../V3.0/INSTALL.md), [verification](../V3.0/VERIFY.md), [controlled failover](FAILOVER.md) and [deployment acceptance](ACCEPTANCE.md), [live validation and recovery sign-off](LIVE-VALIDATION.md), and [release notes](RELEASE-NOTES.md).
 
 | Stage | Software / source |
 |---|---|

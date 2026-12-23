@@ -69,3 +69,5 @@ CE4 and PE2 direct probes timed out and ARP was incomplete during investigation.
 - [Port map](../../lab-reproduction/V3.0/port-map.csv) · [addressing](../../lab-reproduction/V3.0/addressing.csv) · [publication changes](../../lab-reproduction/V3.0/PUBLICATION-CHANGES.md)
 
 Included are 19 PNETLab nodes, 26 network segments and 49 connected interfaces. All 13 router identities match the final topology; the supplied manifest verifies the 11 managed-router exports and scope file. The two upstream exports were supplied separately. The setup is isolated by default and requires manual credential, management VM and authorized upstream configuration. A new deployment has not been executed; the report records original lab results. The switch/VPCS files are baseline examples and Linux/Zabbix components remain reference source rather than full server images.
+
+- [V3.0 release notes](../../lab-reproduction/deployment/RELEASE-NOTES.md) · [Live validation and recovery sign-off](../../lab-reproduction/deployment/LIVE-VALIDATION.md).
