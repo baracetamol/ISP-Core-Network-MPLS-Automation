@@ -25,6 +25,8 @@ The topology and exports were captured from the original final lab. Public copie
 5. For subsequent milestones, read [V1.0 failover evidence](evidence/V1.0/verification.md) and [V2.0/V3.0 setup](docs/ADVANCED-SETUP.md).
 
 ## Technical evidence
+- [Complete version-by-version visual evidence index](evidence/): original screenshots and explanatory captions.
+- [V2.0 monitoring gallery](../versions/V2.0/evidence/) · [V3.0 monitoring and CE gallery](../versions/V3.0/evidence/) · [Final terminal acceptance](../versions/V3.0/evidence/acceptance-transcript.md)
 - [V0.0 technical screenshots](evidence/V0.0/)
 - [V1.0 actual failover terminal capture](evidence/V1.0/controlled-failover.webp)
 - [V1.0 visual case study](evidence/V1.0/V1.0-failover-carousel.pdf)

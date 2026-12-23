@@ -39,6 +39,23 @@ At this management milestone, CE1–CE4 were customer service devices but not ye
 - [Earlier seven-router dashboard source](dashboard/)
 - [Seven-router Ansible inventory and health audit](ansible/)
 
+
+## Original visual evidence
+
+[Open the complete V2.0 evidence gallery →](evidence/)
+
+### Enhanced live NOC dashboard
+
+![Enhanced live NOC dashboard](evidence/03-noc-topology-and-protocols.webp)
+
+Seven routers available, seven SNMP endpoints, zero active problems, two WAN indicators up, BGP 14/14, OSPF 18/18 and LDP 18/18. Port/link status does not independently prove Internet reachability.
+
+### Native Zabbix monitoring
+
+![Native Zabbix monitoring](evidence/01-zabbix-seven-routers.webp)
+
+Zabbix reports seven available hosts and seven available SNMP endpoints. No active problems visible at capture time.
+
 ## Reproduction resources
 
 - [Zabbix and Ansible setup](../../lab-reproduction/docs/ADVANCED-SETUP.md)

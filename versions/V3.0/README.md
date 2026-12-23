@@ -32,6 +32,25 @@ See [verification](verification.md) and [operations](operations.md). The reposit
 - [Eleven-router dashboard reference](dashboard/)
 - [Ansible example inventory and read-only audit](ansible/)
 
+
+## Original visual evidence
+
+[Open the complete V3.0 evidence gallery →](evidence/)
+
+### Final live 11-router NOC dashboard
+
+![Final live 11-router NOC dashboard](evidence/01-final-eleven-router-dashboard.webp)
+
+11/11 router availability and 11/11 SNMP status; zero active problems at capture time; CE1–CE4 are present on topology and inventory. WAN state is unknown and several chart series are still partial in this specific capture. The subsequent terminal audit confirmed full telemetry 11/11.
+
+### CE4 management connectivity investigation
+
+![CE4 management connectivity investigation](evidence/02-ce4-arp-troubleshooting.webp)
+
+CE4 and PE2 direct probes timed out and ARP was incomplete during investigation. This records an intermediate failure, not a final health assertion. CE4 later recovered with successful ping from AUTO-SRV.
+
+[Final terminal acceptance excerpts — 11/11 telemetry and backup verification](evidence/acceptance-transcript.md).
+
 ## Reproduction resources
 
 - [Lab reproduction kit](../../lab-reproduction/)

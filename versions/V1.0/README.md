@@ -25,6 +25,23 @@ The final acceptance evidence was obtained during later integration, not on a se
 
 [Controlled failover verification checklist](failover-verification.md)
 
+
+## Original visual evidence
+
+[Open the complete V1.0 evidence gallery →](evidence/)
+
+### Final controlled failover test
+
+![Final controlled failover test](evidence/03-controlled-failover.webp)
+
+Ansible confirms an ISP2 default, arms rollback and simulates ISP1 failure. PC1 receives replies with one visible timeout. Exact failover duration and alternate hop-by-hop path are not established.
+
+### Upstream disruption: NOC alert
+
+![Upstream disruption: NOC alert](evidence/02-upstream-alert.webp)
+
+Seven-router dashboard shows one active problem; ISP1 WAN state is unknown while the backup WAN is up. This is observability during the test, not proof of successful data-plane failover.
+
 ## Reproduction resources
 
 - [V0.0 starter lab](../../lab-reproduction/baseline/INSTALL.md)

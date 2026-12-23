@@ -33,6 +33,23 @@ The upstream ISP and BGP-EDGE were single points of failure. Dual ISP failover w
 
 The [lab reproduction kit](../../lab-reproduction/) now includes sanitized baseline source inputs for a new isolated lab. The publication copies are not an exact frozen historical archive; a fresh PNETLab import has not been independently executed.
 
+
+## Original visual evidence
+
+[Open the complete V0.0 evidence gallery →](evidence/)
+
+### Original PNETLab topology
+
+![Original PNETLab topology](evidence/01-PNETLab-Topology.png)
+
+Baseline running-lab layout: upstream, core, service edge and customers.
+
+### OSPF and MPLS LDP
+
+![OSPF and MPLS LDP](evidence/02-P1-OSPF-LDP.png)
+
+P1 routing and label-distribution neighbor state.
+
 ## Version files
 - [Baseline link addressing](addressing.csv)
 - [Customer VPN service design](services.md)

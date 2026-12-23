@@ -31,6 +31,23 @@ The final PNETLab export has 19 virtual devices, including 13 routers (11 manage
 
 **Reproduction scope:** V0.0 and V3.0 now include sanitized topology and router configuration inputs. The V3.0 source is the 22 December 2026 final lab export, with all 11 scoped managed-router checksums verified and two separately supplied upstream exports. V1.0 and V2.0 remain documented milestone records, not frozen historical source trees. A clean installation and full restore have not been independently executed. The V3.0 import references isolate external connections, defer credential setup and scheduled jobs, and reuse baseline switch/PC examples. See [publication changes](lab-reproduction/V3.0/PUBLICATION-CHANGES.md). No licensed device images, passwords, original Ubuntu VM images or full private server configurations are distributed.
 
+## Visual evidence — original lab screenshots
+
+Every version now has its own `evidence/` gallery, with full-resolution screenshots and captions showing the actual test results.
+
+| Version | Original screenshot gallery | Evidence |
+|---|---|---|
+| V0.0 | [View 7 screenshots](versions/V0.0/evidence/) | PNETLab, OSPF/LDP, VRFs, VPN routing, NAT, recovery |
+| V1.0 | [View 3 screenshots](versions/V1.0/evidence/) | Dual-ISP controlled failure, alarm and earlier restoration |
+| V2.0 | [View 3 screenshots](versions/V2.0/evidence/) | Zabbix and live seven-router NOC dashboards |
+| V3.0 | [View 4 screenshots](versions/V3.0/evidence/) | Eleven-router NOC, CE integration and troubleshooting |
+
+### V3.0 live NOC — 11 managed routers
+
+![Original V3.0 dashboard showing 11 routers](versions/V3.0/evidence/01-final-eleven-router-dashboard.webp)
+
+The dashboard capture shows 11/11 availability and SNMP. Some graphs are partial and WAN state is unknown in this capture; [subsequent final terminal checks](versions/V3.0/evidence/acceptance-transcript.md) establish 11/11 full telemetry and validated scoped backups.
+
 ## Latest architecture — V3.0
 
 ![Logical network architecture](docs/topology.png)
